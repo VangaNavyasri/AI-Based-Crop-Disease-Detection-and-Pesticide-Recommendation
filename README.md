@@ -170,7 +170,8 @@ The repository currently does not include trained model weights, so trained-mode
 
 | Name | Role |
 |---|---|
-| Navya Sri Vanga | Project Development |
+|Leela Raparthi   | Team Leader      |
+| Navya Sri Vanga | Project Developer|
 
 Add the names and roles of other team members if applicable.
 
