@@ -170,7 +170,7 @@ The repository currently does not include trained model weights, so trained-mode
 
 | Name | Role |
 |---|---|
-|Leela Raparthi   | Team Leader      |
+|Leela Raparthi   | git hub Developer and Team Lead|
 | Navya Sri Vanga | Project Developer|
 
 Add the names and roles of other team members if applicable.
