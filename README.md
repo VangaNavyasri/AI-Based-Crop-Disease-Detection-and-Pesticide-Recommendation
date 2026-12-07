@@ -1,90 +1,203 @@
-# AI-Based Crop Disease Detection and Pesticide Recommendation
+# 🌱 AI-Based Crop Disease Detection and Pesticide Recommendation
 
-A Streamlit website prototype inspired by the supplied screenshot. It includes a dark diagnostic dashboard, architecture selector, image upload, sample directory, result panel, and recommended action plan.
+## 1. Project Overview
 
+The **AI-Based Crop Disease Detection and Pesticide Recommendation** system is a web-based application designed to help farmers identify crop diseases and obtain relevant pesticide recommendations.
 
-## About the Project
-This project is an AI-powered web application that detects crop diseases using plant leaf images and recommends suitable pesticides and preventive measures. It uses Deep Learning and Convolutional Neural Networks (CNN) to identify diseases and support farmers in making better agricultural decisions.
+The project aims to support agricultural development by using image processing, Artificial Intelligence, and Machine Learning concepts.
 
-## Objectives
-- Detect crop diseases from leaf images.
-- Identify the disease using an AI model.
-- Recommend suitable pesticides and treatments.
-- Provide preventive measures to protect crops.
-- Support smart and sustainable agriculture.
+Users can upload crop leaf images through an easy-to-use web interface and access disease-related information and recommendations supported by the application's implemented features.
 
-## Technologies Used
-- Python
-- Streamlit
-- TensorFlow / Keras
-- CNN (Convolutional Neural Network)
-- HTML and CSS
-- NumPy
-- Pillow
+**Note:** This repository currently contains a prototype and does not include trained model weights. Actual AI-based disease classification requires trained model weights.
 
-## Key Features
-- Upload plant leaf images.
-- Detect diseases using an AI model.
-- Display predicted disease names.
-- Provide pesticide recommendations.
-- Suggest preventive measures.
+## 2. Domain
+
+- Agriculture Technology (AgriTech)
+- Artificial Intelligence (AI)
+- Machine Learning (ML)
+- Deep Learning
+- Computer Vision
+
+## 3. Objectives
+
+- Help identify crop diseases using leaf images.
+- Provide disease-related information.
+- Suggest suitable pesticide recommendations where supported.
+- Promote awareness of crop health.
+- Develop an accessible and user-friendly agricultural application.
+
+## 4. Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Backend programming |
+| Streamlit | Web application interface |
+| TensorFlow | Deep learning framework |
+| HTML | Web page structure |
+| CSS | User interface styling |
+| GitHub | Source code management |
+
+## 5. Features
+
 - User-friendly web interface.
+- Crop leaf image upload.
+- Image handling and processing.
+- Disease information and recommendations.
+- Agricultural support information.
 
-## How to Run the Project
+*Features requiring a trained model depend on the availability and integration of trained model weights.*
 
-1. Clone the repository.
-2. Install the required dependencies.
-3. Run the Streamlit application.
+## 6. Project Structure
+
+```text
+AI-Crop-Disease-Detection/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── LICENSE
+├── .gitignore
+│
+├── model/
+│   └── (trained model weights, when available)
+│
+├── assets/
+│   └── (project images and resources)
+│
+└── tests/
+    └── (automated test files)
+```
+
+The structure above describes the intended organization. Only include folders and files that actually exist in the repository.
+
+## 7. Installation and Execution
+
+### Prerequisites
+
+- Python 3.10 or a compatible version.
+- pip package manager.
+- Git.
+- Internet connection for installing dependencies.
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/VangaNavyasri/AI-Based-Crop-Disease-Detection-and-Pesticide-Recommendation.git
+```
+
+### Step 2: Navigate to the Project Folder
+
+```bash
+cd AI-Based-Crop-Disease-Detection-and-Pesticide-Recommendation
+```
+
+### Step 3: Create a Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+### Step 4: Activate the Environment
+
+For Windows:
+
+```bash
+.venv\Scripts\activate
+```
+
+### Step 5: Install Dependencies
 
 ```bash
 pip install -r requirements.txt
-streamlit run app.py
 ```
 
-## Project Domain
-Artificial Intelligence, Machine Learning, Deep Learning, and Smart Agriculture.
-
-## Expected Outcome
-The application helps identify crop diseases quickly and provides relevant treatment suggestions, helping farmers reduce crop damage and improve agricultural productivity.
-
-## Future Enhancements
-- Support for more crop varieties.
-- Multilingual support.
-- Mobile application integration.
-- Improved disease prediction accuracy.
-- Weather-based disease monitoring.
-
-## Developed By
-AI-Based Crop Disease Detection and Pesticide Recommendation Project.
-
-## Run on Windows (VS Code)
-
-1. Install Python 3.10 or newer.
-2. Extract this ZIP file.
-3. Open the extracted folder in VS Code.
-4. Open Terminal → New Terminal.
-5. Run:
+### Step 6: Run the Application
 
 ```bash
-py -m venv .venv
-.venv\\Scripts\\activate
-pip install -r requirements.txt
 streamlit run app.py
 ```
 
-If `py` is not recognized, use `python` instead.
+The application will open in your web browser.
 
-The app opens at `http://localhost:8501`.
+## 8. Testing
 
-## Project files
+Testing is important to verify the functionality and reliability of the application.
 
-- `app.py` — Streamlit website.
-- `assets/` — generated illustrative sample leaf images.
-- `models/` — place your trained model weights here.
-- `requirements.txt` — Python dependencies.
+### Automated Testing
 
-## Important model note
+The project can use Python's Pytest framework for automated testing.
 
-This ZIP is a working **front-end academic prototype**, not a trained crop-disease AI model. The sample directory uses preset labels and illustrative confidence values. Uploaded images show a clearly marked placeholder result. To make real predictions, integrate a trained model and its preprocessing/class-label mapping in `app.py`; add the model weights under `models/`.
+Install Pytest:
 
-Pesticide suggestions are intentionally cautious and general. Confirm diagnosis, local registration, crop suitability, label directions, and protective measures with a qualified agricultural extension officer before using any product.
+```bash
+pip install pytest
+```
+
+Run the tests:
+
+```bash
+pytest -v
+```
+
+### Suggested Test Cases
+
+| Test Case | Expected Result |
+|---|---|
+| Application startup | Application launches successfully |
+| Valid image upload | Image is accepted |
+| Invalid file upload | Invalid file is handled appropriately |
+| Image processing | Image is processed correctly |
+| Disease prediction | Prediction is returned when trained weights are integrated |
+| Recommendation display | Recommendation is displayed when supported |
+
+**Testing status:** Automated test results should be recorded after executing the tests. No test pass results are claimed until they have been verified.
+
+## 9. AI Tools Used
+
+### A. AI Technologies Intended for the Product
+
+- TensorFlow: Deep learning framework.
+- Computer Vision: Crop leaf image analysis.
+- CNN (Convolutional Neural Network): Intended approach for image-based disease classification.
+
+The repository currently does not include trained model weights, so trained-model inference is not yet available.
+
+### B. AI Tools Used During Development
+
+- ChatGPT: Assistance with project planning, Python code development, debugging, documentation, and understanding implementation concepts.
+
+## 10. Team Members
+
+| Name | Role |
+|---|---|
+| Navya Sri Vanga | Project Development |
+
+Add the names and roles of other team members if applicable.
+
+## 11. Future Enhancements
+
+- Integrate a properly trained crop disease classification model.
+- Support multiple crop varieties.
+- Improve prediction accuracy through model training and validation.
+- Provide multilingual support for farmers.
+- Expand pesticide recommendations using verified agricultural guidance.
+- Develop a mobile-friendly interface.
+
+## 12. Conclusion
+
+The AI-Based Crop Disease Detection and Pesticide Recommendation project aims to combine agriculture and Artificial Intelligence to support farmers in identifying crop diseases and accessing relevant agricultural recommendations.
+
+The current implementation is a prototype, with trained model integration identified as an important next step.
+
+## 13. Repository Link
+
+GitHub Repository:
+
+https://github.com/VangaNavyasri/AI-Based-Crop-Disease-Detection-and-Pesticide-Recommendation
+
+---
+
+**Project Title:** AI-Based Crop Disease Detection and Pesticide Recommendation  
+**Domain:** Agriculture and Artificial Intelligence  
+**Programming Language:** Python  
+**Framework:** Streamlit
