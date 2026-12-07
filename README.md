@@ -1,7 +1,7 @@
 # AI-Based Crop Disease Detection and Pesticide Recommendation
 
 A Streamlit website prototype inspired by the supplied screenshot. It includes a dark diagnostic dashboard, architecture selector, image upload, sample directory, result panel, and recommended action plan.
-# AI-Based Crop Disease Detection and Pesticide Recommendation
+
 
 ## About the Project
 This project is an AI-powered web application that detects crop diseases using plant leaf images and recommends suitable pesticides and preventive measures. It uses Deep Learning and Convolutional Neural Networks (CNN) to identify diseases and support farmers in making better agricultural decisions.
