@@ -169,8 +169,10 @@ The repository currently does not include trained model weights, so trained-mode
 ## 10. Team Members
 
 | S.no   | Name            |
+|--------|-----------------|
 
 |    1   | Leela Raparthi  | 
+
 |    2   | Navya Sri Vanga | 
 
 
