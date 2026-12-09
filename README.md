@@ -164,16 +164,16 @@ The repository currently does not include trained model weights, so trained-mode
 
 ### B. AI Tools Used During Development
 
-- ChatGPT: Assistance with project planning, Python code development, debugging, documentation, and understanding implementation concepts.
+- ChatGPT: Assistance with project planning, Python code development, debugging, documentation, and understanding implementation concep
 
 ## 10. Team Members
 
-| Name | Role |
-|---|---|
-|Leela Raparthi   | git hub Developer and Team Lead|
-| Navya Sri Vanga | Project Developer|
+| S.no   | Name            |
 
-Add the names and roles of other team members if applicable.
+|    1   | Leela Raparthi  | 
+|    2   | Navya Sri Vanga | 
+
+
 
 ## 11. Future Enhancements
 
